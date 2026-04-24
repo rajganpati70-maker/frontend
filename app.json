@@ -1,0 +1,33 @@
+{
+  "expo": {
+    "name": "Telegram Clone",
+    "slug": "telegram-clone",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "scheme": "tgclone",
+    "userInterfaceStyle": "automatic",
+    "splash": {
+      "resizeMode": "contain",
+      "backgroundColor": "#0088cc"
+    },
+    "assetBundlePatterns": ["**/*"],
+    "android": {
+      "package": "com.tgclone.app",
+      "adaptiveIcon": {
+        "backgroundColor": "#0088cc"
+      }
+    },
+    "ios": {
+      "bundleIdentifier": "com.tgclone.app",
+      "supportsTablet": true
+    },
+    "web": {
+      "bundler": "metro",
+      "output": "static"
+    },
+    "plugins": ["expo-router"],
+    "experiments": {
+      "typedRoutes": true
+    }
+  }
+}
